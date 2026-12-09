@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.josemiguelparadav.twa",
+    "sha256_cert_fingerprints": ["96:51:D0:89:BA:D9:7E:21:DA:89:B9:8A:9A:FE:C3:38:00:FD:B9:9E:04:A1:29:F1:3F:FF:A1:3D:5B:E5:54:02"]
+  }
+}]
